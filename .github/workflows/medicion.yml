@@ -1,7 +1,7 @@
 name: Medicion CI
 on:
-  push:
-    branches: [tmp/ci-medicion]
+  pull_request:
+    types: [opened, synchronize]
 permissions:
   contents: read
 jobs:
